@@ -10,3 +10,6 @@ I will also consider a login function to add new songs to the list.(*Look at edi
 
 EDIT 2015-10-26:  
 If the user want to contribute he/she can add song by entering artist name, song name and chords. This function won't require any log in since i don't see any reason to have login.
+
+
+Kim Nilsson - Utvecklare av digitala tjänster, Linnéuniversitetet.
