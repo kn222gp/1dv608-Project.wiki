@@ -9,7 +9,7 @@ _Notes from examination:_
  _I would like to list or browse songs._  
   
  _All in one model_  
- _Divide into Artist, Song, DAL etc..._  
+ _Divide into Artist, Song, DAL etc..._    
  _String deps_  
  _Error strings from model_  
 
