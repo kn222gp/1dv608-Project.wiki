@@ -6,7 +6,7 @@ Daniels feedback:
   
 _Notes from examination:_  
  _Input is lost when failing to add all fields._ - Done!  
- _I would like to list or browse songs._  
+ _I would like to list or browse songs._  - Done!
   
  _All in one model. Divide into Artist, Song, DAL etc..._    
  _String deps_  
@@ -15,3 +15,4 @@ _Notes from examination:_
 ---
 
 * Removed throws of exeptions from model layer and put error handling of inputs directly in the view.
+* Added a button. This button, once clicked, lists all songs in the database.
