@@ -11,6 +11,6 @@ _I would like to list or browse songs  _
 _All in one model  _
 _Divide into Artist, Song, DAL etc...  _
 _String deps  _
-_Error strings from model  _
+_Error strings from model_
 
 * Removed throws of exeptions from model layer and put error handling of inputs directly in the view.
