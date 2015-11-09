@@ -5,13 +5,13 @@
 Daniels feedback:  
   
 _Notes from examination:_  
-_Input is lost when failing to add all fields._  
-_I would like to list or browse songs._  
+* _Input is lost when failing to add all fields._  
+* _I would like to list or browse songs._  
   
-_All in one model_
-_Divide into Artist, Song, DAL etc..._
-_String deps_
-_Error strings from model_  
+* _All in one model_  
+* _Divide into Artist, Song, DAL etc..._  
+* _String deps_  
+* _Error strings from model_  
 
 ---
 
