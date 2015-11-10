@@ -12,9 +12,9 @@ _Notes from examination:_
   
  _All in one model. Divide into Artist, Song, DAL etc..._    
  _String deps_  
- _Error strings from model_  
+ _Error strings from model_  - Done!
 
 ---
 
-* Removed throws of exeptions from model layer and put error handling of inputs directly in the view.
+* Removed throws of exeptions from model layer and put error handling of inputs directly in the view. For example if the searched artist does not exist in database.
 * Added a button. This button, once clicked, lists all songs in the database.
