@@ -19,3 +19,4 @@ _Notes from examination:_
 * Removed throws of exeptions from model layer and put error handling of inputs directly in the view. For example if the searched artist does not exist in database.
 * Added a button. This button, once clicked, lists all songs in the database.
 * Removed string dependencies by putting the string in a static variable.
+* Changed some names to better represent what they do.
