@@ -20,3 +20,4 @@ _Notes from examination:_
 * Added a button. This button, once clicked, lists all songs in the database.
 * Removed string dependencies by putting the string in a static variable.
 * Changed some names to better represent what they do.
+* Added Use-cases, which I had forgot to do before. Now there is Use-cases, test-cases and requirements.
