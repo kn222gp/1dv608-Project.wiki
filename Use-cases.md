@@ -46,3 +46,49 @@
 * Site renders error message saying, 'You have to write something in the search field.'.
 
 ---  
+
+####Use-case 5
+#####Preconditions
+* User have navigated to page. Use-case 1
+
+#####Scenario
+* User clicks the link to add song.
+* Site sends the user to a new page.
+* Site renders a form with three input fields and an add button.
+* A link to go back to start page is shown.
+
+####Use-case 6
+#####Preconditions 
+* User have navigated to add page. Use-case 5
+
+#####Scenario
+* User write text in artist field.
+* User write text in song field.
+* User write text in chords field.
+* User press Enter.
+* Site gives the user feedback in text, saying the song has been added.
+
+#####Alternative scenario 1
+* User write text in artist field.
+* User press Enter.
+* Site gives the user feedback in text, saying song field cannot be empty.
+
+#####Alternative scenario 2
+* User write text in artist field.
+* User write text in song field.
+* User press Enter.
+* Site gives the user feedback in text, saying the chords field cannot be empty.
+
+#####Alternative scenario 3
+* User write text in artist field.
+* User write text in song field.
+* User write text in chords field.
+* User press Enter.
+* Site gives the user feedback in text, saying the song already exists.
+
+#####Alternative scenario 4
+* User write text in artist field.
+* User write text in song field including html tags.
+* User write text in chords field.
+* User press Enter.
+* Site gives the user feedback in text, saying the song field contains forbidden characters.
