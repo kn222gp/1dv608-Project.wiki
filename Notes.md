@@ -16,8 +16,10 @@ _Notes from examination:_
 
 ---
 
-* Removed throws of exeptions from model layer and put error handling of inputs directly in the view. For example if the searched artist does not exist in database.
+* Changed the way throws of exeptions from model layer works and put error handling of inputs directly in the view. For example if the posted field is empty.
 * Added a button. This button, once clicked, lists all songs in the database.
 * Removed string dependencies by putting the string in a static variable.
 * Changed some names to better represent what they do.
 * Added Use-cases, which I had forgot to do before. Now there is use-cases, test-cases and requirements.
+* Found a bug where I could only add songs to existing artists. This is now fixed and I can add artists and songs from scratch.
+* Added a regex. This regex check so that the input fields only contains numbers or captial/lowercase alphabetic characters. Dollarsigns, slashes etc are not allowed.
