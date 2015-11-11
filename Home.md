@@ -4,6 +4,7 @@
 * [Vision](https://github.com/kn222gp/1dv608-Project/wiki/Vision)  
 * [Test cases](https://github.com/kn222gp/1dv608-Project/wiki/Test-cases)  
 * [Requirements](https://github.com/kn222gp/1dv608-Project/wiki/Requirements)  
+* [Use-cases](https://github.com/kn222gp/1dv608-Project/wiki/Use-cases)
 * [Notes](https://github.com/kn222gp/1dv608-Project/wiki/Notes)  
 
 ---  
