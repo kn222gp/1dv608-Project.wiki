@@ -38,7 +38,7 @@
 * Site renders a list of songs in the database inside a fieldset that matches the searched value. This is rendered below the link to add songs. The page remains the same otherwise.  
 #####Alternative scenario 1
 * User write text in search field and press Enter.
-* Site renders error message saying, 'Not found in database.'.
+* Site renders error message saying, 'Not found in database.'.  
 #####Alternative scenario 2
 * User does not write text in search field and press Enter.
 * Site renders error message saying, 'You have to write something in the search field.'.
