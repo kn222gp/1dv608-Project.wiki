@@ -23,3 +23,6 @@ _Notes from examination:_
 * Added Use-cases, which I had forgot to do before. Now there is use-cases, test-cases and requirements.
 * Found a bug where I could only add songs to existing artists. This is now fixed and I can add artists and songs from scratch.
 * Added a regex. This regex check so that the input fields only contains numbers or captial/lowercase alphabetic characters. Dollarsigns, slashes etc are not allowed.
+* Added a login functionality for admin.
+* Added delete functionality for admin.
+* Refactored code so that I now have DAL classes. Example ArtistDAL and SongDAL.
