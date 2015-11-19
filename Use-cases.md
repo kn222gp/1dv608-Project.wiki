@@ -92,3 +92,71 @@
 * User write text in chords field.
 * User press Enter.
 * Site gives the user feedback in text, saying the song field contains forbidden characters.
+
+---  
+
+####Use-case 7
+#####Preconditions
+* User have navigated to page. Use-case 1
+
+#####Scenario
+* User clicks the link to login.
+* Site sends the user to a login page.
+* Site renders a form with two input fields and a login button.
+* A link to go back to start page is shown.
+
+---  
+
+####Use-case 8
+#####Preconditions
+* User have navigated to login page. Use-case 7
+
+#####Scenario
+* User enter Admin in the first input field.
+* User enter the Password in the second input field.
+* User click the login button.
+* User are sent to the start page.
+* Text are presented that user is logged in as admin.
+* A logout button is shown.  
+
+#####Alternative scenario 1
+* User enter wrong username (ex. Guest) in the first input field.
+* User click the login button.
+* Site renders error message saying that password is missing.
+* The text in the first input field is saved. (in this ex.: Guest).  
+
+#####Alternative scenario 2
+* User enter wrong username (ex. Guest) in the first input field.
+* User enter wrong password (ex. pass) in the second input field.
+* User click the login button.
+* Site renders error message saying that username of password is wrong.
+* The text in the first input field is saved. (in this ex.: Guest).  
+
+#####Alternative scenario 3
+* User click the login button.
+* Site renders error message saying that username is missing.  
+
+---  
+
+####Use-case 9 
+#####Preconditions
+* User have logged in. Use-case 8
+* User have brought up a list of songs. Use-case 2 or Use-case 4
+
+#####Scenario
+* Site now show delete buttons next to each song instead of only showing the songs.
+* User click on delete button next to a song (ex. testsong) in the list.
+* Site sends the user back to start page.
+* User do use-case 2 or use-case 4.
+* The song (in this ex.: testsong) is now removed.  
+
+---  
+
+####Use-case 10 
+#####Preconditions
+* User have logged in. Use-case 8
+
+#####Scenario
+* User click the logout button.
+* User is sent to start page.
+* The logout button is removed and a link to login page is once again shown.
