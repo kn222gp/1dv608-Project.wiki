@@ -26,3 +26,4 @@ _Notes from examination:_
 * Added a login functionality for admin.
 * Added delete functionality for admin.
 * Refactored code so that I now have DAL classes. Example ArtistDAL and SongDAL.
+* Added class diagram to github.
