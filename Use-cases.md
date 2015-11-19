@@ -3,7 +3,7 @@
 ####Use-case 1
 * User navigate to the site.
 * Site renders the start page.
-* A welcome text is shown together with a search field, a list songs button and a link to add songs.  
+* A welcome text is shown together with a search field, a list songs button, a link to login and a link to add songs.  
 
 ---  
 
